@@ -26,6 +26,6 @@ int z = 0;
 |-|-|
 | Text1 | Text 2 |
 
-![Github Shield](https://img.shields.io/static/v1?label=Version&message=1.0&color=informational)
+![Github Shield](https://img.shields.io/static/v1?label=Asteroids%20Game&message=V%201.0&color=informational)
 
 <img src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png" width="100" title="Bildbeschreibung" />
