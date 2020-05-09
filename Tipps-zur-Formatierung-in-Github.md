@@ -13,8 +13,8 @@
 > Hinweis
 
 `Code`
-```console
-Text wie in Console
+```java
+int z = 0;
 ```
 @rami-alkhooli 
 - [ ] Unchecked
@@ -24,5 +24,7 @@ Text wie in Console
 |Header1|Header2|
 |-|-|
 | Text1 | Text 2 |
+
+![Github Shield](https://img.shields.io/static/v1?label=Version&message=1.0&color=informational)
 
 <img src="https://cdn4.iconfinder.com/data/icons/iconsimple-logotypes/512/github-512.png" width="100" title="Bildbeschreibung" />
